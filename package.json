@@ -1,0 +1,7 @@
+{
+  "name": "voice-isolator-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Welcome, uninstall and feedback pages for Voice Isolator",
+  "engines": {"node": ">=22"}
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Voice Isolator Privacy</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/pages.css">
+</head>
+<body class="policy-page">
+<main class="shell policy">
+  <h1>Voice Isolator Privacy Policy</h1>
+  <p>Last updated: December 9, 2026</p>
+  <p>Voice Isolator is a Chrome extension that reduces background sound in an audio or video recording you choose and downloads the processed speech as a WAV file.</p>
+  <h2>Your recordings stay on your device</h2>
+  <p>The extension processes your selected recording locally in your browser. It does not upload your audio, video, filenames or processed recordings to the developer or an external processing service. It does not use your microphone, record live audio or read the sound from your tabs.</p>
+  <p>There are no accounts, advertising trackers or third-party analytics inside the extension. The processing engine is included with the extension; it does not download code or models from a remote server.</p>
+  <h2>What stays in your browser</h2>
+  <p>The selected file, generated audio and processing state are temporarily stored in the extension’s local browser database (IndexedDB), so processing can continue when you close the popup. The original file on your computer is not changed.</p>
+  <p>After successful processing, the temporary input copy is removed. The processed audio is available for another download for 30 minutes after a download completes or fails. Retryable processing errors may retain the input for 30 minutes. Expired files are cleaned up while the extension is running or when you next open it; closing Chrome can delay cleanup. Starting another recording replaces the previous temporary files.</p>
+  <p>The extension also uses <code>chrome.storage.local</code> to remember the dates you used it successfully, whether you answered the rating prompt and when a dismissed prompt may appear again. The job record can contain the recording’s filename and download status. This information is not sent to the developer.</p>
+  <p>Removing the extension clears its local browser storage. WAV files you downloaded remain in your downloads folder until you delete them.</p>
+  <h2>Permissions, explained</h2>
+  <ul>
+    <li><strong>downloads</strong> — saves the processed WAV, checks the status of downloads started by the extension and lets you download the result again. It does not transmit your download history.</li>
+    <li><strong>offscreen</strong> — runs audio decoding and local processing in a hidden extension document, so the popup does not have to stay open. It is not used to access your microphone.</li>
+    <li><strong>storage</strong> — saves the rating prompt’s state and successful-use dates locally.</li>
+  </ul>
+  <p>The extension has no website access permissions or content scripts. It does not read the pages you visit, your browsing history or the contents of your tabs.</p>
+  <h2>Pages the extension opens</h2>
+  <ul>
+    <li>A welcome page opens once after installation. Chrome opens an optional feedback page after removal. Both are hosted on GitHub Pages.</li>
+    <li>Choosing 4–5 stars opens the extension’s Chrome Web Store reviews page. Choosing 1–3 stars opens its feedback page. Clicking a star does not post a store review or submit a feedback message.</li>
+    <li>The welcome, removal and feedback pages use Umami web analytics to measure page visits. This analytics code runs on those web pages, not inside the extension, and does not receive your recordings.</li>
+  </ul>
+  <h2>Feedback you choose to send</h2>
+  <p>Sending feedback is optional. The removal form sends your selected reason and any comment you enter. The feedback form sends only your answer to “What should be better?”. Neither form asks for an email address. Responses are sent to the developer through Google Forms. Do not include private recordings or other sensitive information in a comment.</p>
+  <p>GitHub Pages, Umami, Google Forms and the Chrome Web Store are external services with their own privacy policies. If you open a public GitHub issue, the information you post is public.</p>
+  <h2>Changes to this policy</h2>
+  <p>Updates will be published at this address with a revised date.</p>
+  <h2>Contact</h2>
+  <p>For privacy questions, <a href="https://github.com/alxrum/voice-isolator-pages/issues" target="_blank" rel="noopener">open an issue on GitHub</a>. Please do not post sensitive information.</p>
+  <p>Voice Isolator is an independent product and is not affiliated with or endorsed by Google. Chrome and Chrome Web Store are trademarks of Google LLC.</p>
+</main>
+</body>
+</html>
